@@ -68,8 +68,8 @@ public:
         // Methods
         bool open_db();
         bool close_db();
-        bool connect();
-        bool disconnect();
+        bool connect_db();
+        bool disconnect_db();
         bool query(const String &sql_query);
         bool query_chunk(const String &sql_query);
 

@@ -15,8 +15,8 @@ void GDDuckDB::_bind_methods() {
 
         ClassDB::bind_method(D_METHOD("open_db"), &GDDuckDB::open_db);
         ClassDB::bind_method(D_METHOD("close_db"), &GDDuckDB::close_db);
-        ClassDB::bind_method(D_METHOD("connect"), &GDDuckDB::connect);
-        ClassDB::bind_method(D_METHOD("disconnect"), &GDDuckDB::disconnect);
+        ClassDB::bind_method(D_METHOD("connect_db"), &GDDuckDB::connect_db);
+        ClassDB::bind_method(D_METHOD("disconnect_db"), &GDDuckDB::disconnect_db);
         ClassDB::bind_method(D_METHOD("query", "sql_query"), &GDDuckDB::query);
 
         ClassDB::bind_method(D_METHOD("set_read_only", "read_only"), &GDDuckDB::set_read_only);
@@ -59,7 +59,7 @@ GDDuckDB::~GDDuckDB() {
         function_registry.shrink_to_fit();
         /* Close the database connection if it is still open */
         if (con) {
-            disconnect();
+            disconnect_db();
             if (db) {
                 close_db();
             }
@@ -74,7 +74,7 @@ bool GDDuckDB::is_connection_valid() {
     }
 
     if (!con) {
-        UtilityFunctions::printerr("GDDuckDB Error: Connection must be made be opened. Hint: Use `connect()`");
+        UtilityFunctions::printerr("GDDuckDB Error: Connection must be made be opened. Hint: Use `connect_db()`");
         return false;
     }
     return true;
@@ -282,7 +282,7 @@ const char* GDDuckDB::duckdb_type_to_string(duckdb_type type) {
         }
 }
 
-bool GDDuckDB::connect() {
+bool GDDuckDB::connect_db() {
         if (db) {
 
             duckdb_state status = duckdb_connect(db, &con);
@@ -363,7 +363,7 @@ TypedArray<Dictionary> GDDuckDB::get_query_result() const {
 }
 
 
-bool GDDuckDB::disconnect() {
+bool GDDuckDB::disconnect_db() {
         if (!con) {
             UtilityFunctions::printerr("GDDuckDB Error: Can't disconnect when no connection is connected!");
             return false;
