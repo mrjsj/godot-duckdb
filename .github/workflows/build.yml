@@ -200,7 +200,7 @@ jobs:
           cp demo/addons/godot-duckdb/gdduckdb.gdextension assetlib/addons/godot-duckdb/
           cp -rf demo/addons/godot-duckdb/bin assetlib/addons/godot-duckdb/
           (cd assetlib && python "$GITHUB_WORKSPACE/.github/workflows/create_plugin_cfg.py" "${GITHUB_REF#refs/tags/}")
-          (cd assetlib && zip -r "$GITHUB_WORKSPACE/assetlib.zip" addons/)
+          (cd assetlib && zip -r "$GITHUB_WORKSPACE/godot-duckdb.zip" addons/)
 
           zip -r demo.zip demo/
           cd ${{ env.TARGET_PATH }}/..
@@ -213,6 +213,6 @@ jobs:
           files: |
             ${{ env.PROJECT_FOLDER }}/demo.zip
             ${{ env.PROJECT_FOLDER }}/${{ env.TARGET_PATH }}/../bin.zip
-            ${{ env.PROJECT_FOLDER }}/assetlib.zip
+            ${{ env.PROJECT_FOLDER }}/godot-duckdb.zip
           draft: true
           prerelease: true
