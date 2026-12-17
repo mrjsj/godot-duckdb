@@ -6,7 +6,7 @@ func _ready():
 	
 	db = GDDuckDB.new()
 	db.open_db()
-	db.connect()
+	db.connect_db()
 	
 	# Normal query
 	var sql_query = "SELECT 'Hello, world!' as msg;"
@@ -47,5 +47,5 @@ func _ready():
 	
 	print(data_result)
 
-	db.disconnect()
+	db.disconnect_db()
 	db.close_db()

@@ -49,7 +49,7 @@ var db = GDDuckDB.new()
 # db.set_path("path/to/db") # Optionally set path to database, otherwise opens in-memory database
 # db.set_read_only(true) # Optionally set read_only to true/false. Default is false.
 db.open_db()
-db.connect()
+db.connect_db()
 
 sql_query = "SELECT 'Hello, world!' AS msg"
 
@@ -59,7 +59,7 @@ var result = db.get_query_result()
 print(result)
 # prints "[{ "msg": "Hello, world!" }]"
 
-db.disconnect()
+db.disconnect_db()
 db.close_db()
 
 ```
@@ -76,9 +76,9 @@ db.close_db()
 
 - Boolean success = **close_db()**
 
-- Boolean success = **connect()**
+- Boolean success = **connect_db()**
 
-- Boolean success = **disconnect()**
+- Boolean success = **disconnect_db()**
 
 - Boolean success = **query(** String sql_string **)**
 
