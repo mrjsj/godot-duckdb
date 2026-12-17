@@ -1,4 +1,4 @@
-Download the demo-project and/or the necessary binaries below.
+Download the demo project, Asset Library add-on, and/or the necessary binaries below.
 
 ### Dependencies Versions
 
