@@ -3,7 +3,7 @@ Download the demo-project and/or the necessary binaries below.
 ### Dependencies Versions
 
 Godot v4.4.1
-DuckDB v1.3.2
+DuckDB v2.0.1
 
 ### Supported Operating Systems:
 - Mac OS X (universal)

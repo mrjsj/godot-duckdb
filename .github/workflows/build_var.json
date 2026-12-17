@@ -12,7 +12,7 @@
             "flags": "arch=universal",
             "skip": false,
             "cache-name": "macos-universal",
-            "duckdb-url-name": "libduckdb-osx-universal",
+            "duckdb-package-name": "duckdb-shared-libs-osx-universal",
             "duckdb-lib-name": "libduckdb.dylib"            
         },
         {
@@ -23,7 +23,7 @@
             "additional-python-packages": "pywin32",
             "cache-name": "win-x86_64-msvc",
             "skip": true,
-            "duckdb-url-name": "libduckdb-windows-amd64",
+            "duckdb-package-name": "duckdb-shared-libs-windows-amd64",
             "duckdb-lib-name": "duckdb"         
         },
         {
@@ -34,7 +34,7 @@
             "skip": false,
             "flags": "use_mingw=yes",
             "cache-name": "win-x86_64-mingw",
-            "duckdb-url-name": "libduckdb-windows-amd64",
+            "duckdb-package-name": "duckdb-shared-libs-windows-amd64",
             "duckdb-lib-name": "duckdb"
         },
         {
@@ -45,7 +45,7 @@
             "artifact-extension": "so",
             "skip": false,
             "cache-name": "linux-x86_64",
-            "duckdb-url-name": "libduckdb-linux-amd64",
+            "duckdb-package-name": "duckdb-shared-libs-linux-amd64",
             "duckdb-lib-name": "libduckdb.so"            
         },
         {
@@ -56,7 +56,7 @@
             "artifact-extension": "so",
             "skip": true,
             "cache-name": "linux-arm64",
-            "duckdb-url-name": "libduckdb-linux-aarch64",
+            "duckdb-package-name": "duckdb-shared-libs-linux-arm64",
             "duckdb-lib-name": "libduckdb.so"            
         },        
         {
