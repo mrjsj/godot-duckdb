@@ -197,6 +197,7 @@ jobs:
 
           mkdir -p assetlib/addons/godot-duckdb
           cp LICENSE assetlib/addons/godot-duckdb/
+          cp demo/addons/godot-duckdb/DUCKDB_LICENSE assetlib/addons/godot-duckdb/
           cp demo/addons/godot-duckdb/godot-duckdb.gd assetlib/addons/godot-duckdb/
           cp demo/addons/godot-duckdb/gdduckdb.gdextension assetlib/addons/godot-duckdb/
           cp -rf demo/addons/godot-duckdb/bin assetlib/addons/godot-duckdb/
