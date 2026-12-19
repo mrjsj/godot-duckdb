@@ -196,6 +196,7 @@ jobs:
           cp -rf ${{steps.download.outputs.download-path}}/artifact-linux-template_release/* ${{ env.TARGET_PATH }}          
 
           mkdir -p assetlib/addons/godot-duckdb
+          cp LICENSE assetlib/addons/godot-duckdb/
           cp demo/addons/godot-duckdb/godot-duckdb.gd assetlib/addons/godot-duckdb/
           cp demo/addons/godot-duckdb/gdduckdb.gdextension assetlib/addons/godot-duckdb/
           cp -rf demo/addons/godot-duckdb/bin assetlib/addons/godot-duckdb/
